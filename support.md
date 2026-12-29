@@ -14,7 +14,7 @@ Open **Summary**. To correct or delete an entry, tap it. To add a missing one, t
 
 ### I tapped the wrong thing
 
-Tap **Undo**. If **Undo** is gone, open **Summary**. For 10 minutes, the **Last change** row can take back some changes, such as an entry that you added or deleted. It cannot take back a tap on the timer. To fix a feed that you finished by mistake, tap the entry and correct it. If you cannot make the feed longer, delete it and use **Add past entry**.
+Tap **Undo**. If **Undo** is gone, open **Summary**. For 10 minutes, a row there that begins with **Undo** can take back some changes, such as an entry that you added or deleted. It says what it takes back, for example **Undo delete, 3.5 oz bottle**. It cannot take back a tap on the timer. To fix a feed that you finished by mistake, tap the entry and correct it. If you cannot make the feed longer, delete it and use **Add past entry**.
 
 ## Widgets and the Lock Screen
 
